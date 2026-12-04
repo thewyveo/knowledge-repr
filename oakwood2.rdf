@@ -1,0 +1,1744 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://example.org/oakwood#"
+     xml:base="http://example.org/oakwood"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <owl:Ontology rdf:about="http://example.org/oakwood"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://example.org/oakwood#adjacentTo -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/oakwood#adjacentTo">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#SymmetricProperty"/>
+        <rdfs:domain rdf:resource="http://example.org/oakwood#Location"/>
+        <rdfs:range rdf:resource="http://example.org/oakwood#Location"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://example.org/oakwood#atLocation -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/oakwood#atLocation">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://example.org/oakwood#Evidence"/>
+        <rdfs:range rdf:resource="http://example.org/oakwood#Location"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://example.org/oakwood#atTime -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/oakwood#atTime">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://example.org/oakwood#Evidence"/>
+        <rdfs:range rdf:resource="http://example.org/oakwood#TimePoint"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://example.org/oakwood#before -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/oakwood#before">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+        <rdfs:domain rdf:resource="http://example.org/oakwood#TimePoint"/>
+        <rdfs:range rdf:resource="http://example.org/oakwood#TimePoint"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://example.org/oakwood#businessPartnerOf -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/oakwood#businessPartnerOf">
+        <rdfs:subPropertyOf rdf:resource="http://example.org/oakwood#knows"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#SymmetricProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://example.org/oakwood#claimedLocation -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/oakwood#claimedLocation">
+        <rdfs:domain rdf:resource="http://example.org/oakwood#Statement"/>
+        <rdfs:range rdf:resource="http://example.org/oakwood#Location"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://example.org/oakwood#claimedTime -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/oakwood#claimedTime">
+        <rdfs:domain rdf:resource="http://example.org/oakwood#Statement"/>
+        <rdfs:range rdf:resource="http://example.org/oakwood#TimePoint"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://example.org/oakwood#collectedBy -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/oakwood#collectedBy">
+        <rdfs:domain rdf:resource="http://example.org/oakwood#Evidence"/>
+        <rdfs:range rdf:resource="http://example.org/oakwood#Investigator"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://example.org/oakwood#committed -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/oakwood#committed">
+        <owl:inverseOf rdf:resource="http://example.org/oakwood#committedBy"/>
+        <rdfs:domain rdf:resource="http://example.org/oakwood#Person"/>
+        <rdfs:range rdf:resource="http://example.org/oakwood#Crime"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://example.org/oakwood#committedBy -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/oakwood#committedBy"/>
+    
+
+
+    <!-- http://example.org/oakwood#consistentWith -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/oakwood#consistentWith">
+        <rdfs:domain rdf:resource="http://example.org/oakwood#PhysicalObject"/>
+        <rdfs:range rdf:resource="http://example.org/oakwood#Injury"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://example.org/oakwood#contradictedBy -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/oakwood#contradictedBy">
+        <rdfs:domain rdf:resource="http://example.org/oakwood#Statement"/>
+        <rdfs:range rdf:resource="http://example.org/oakwood#Evidence"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://example.org/oakwood#corroboratedBy -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/oakwood#corroboratedBy">
+        <rdfs:domain rdf:resource="http://example.org/oakwood#Statement"/>
+        <rdfs:range rdf:resource="http://example.org/oakwood#Evidence"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://example.org/oakwood#employedBy -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/oakwood#employedBy">
+        <rdfs:subPropertyOf rdf:resource="http://example.org/oakwood#knows"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://example.org/oakwood#foundOn -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/oakwood#foundOn">
+        <rdfs:domain rdf:resource="http://example.org/oakwood#Trace"/>
+        <rdfs:range rdf:resource="http://example.org/oakwood#PhysicalObject"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://example.org/oakwood#hasMotive -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/oakwood#hasMotive">
+        <rdfs:domain rdf:resource="http://example.org/oakwood#Person"/>
+        <rdfs:range rdf:resource="http://example.org/oakwood#Motive"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://example.org/oakwood#investigates -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/oakwood#investigates">
+        <rdfs:domain rdf:resource="http://example.org/oakwood#Investigator"/>
+        <rdfs:range rdf:resource="http://example.org/oakwood#Crime"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://example.org/oakwood#keptIn -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/oakwood#keptIn">
+        <rdfs:domain rdf:resource="http://example.org/oakwood#PhysicalObject"/>
+        <rdfs:range rdf:resource="http://example.org/oakwood#Location"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://example.org/oakwood#knows -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/oakwood#knows">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#SymmetricProperty"/>
+        <rdfs:domain rdf:resource="http://example.org/oakwood#Person"/>
+        <rdfs:range rdf:resource="http://example.org/oakwood#Person"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://example.org/oakwood#leftTrace -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/oakwood#leftTrace">
+        <rdfs:domain rdf:resource="http://example.org/oakwood#Person"/>
+        <rdfs:range rdf:resource="http://example.org/oakwood#Trace"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://example.org/oakwood#leftTraceOn -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/oakwood#leftTraceOn">
+        <rdfs:domain rdf:resource="http://example.org/oakwood#Person"/>
+        <rdfs:range rdf:resource="http://example.org/oakwood#PhysicalObject"/>
+        <owl:propertyChainAxiom rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://example.org/oakwood#leftTrace"/>
+            <rdf:Description rdf:about="http://example.org/oakwood#foundOn"/>
+        </owl:propertyChainAxiom>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://example.org/oakwood#madeStatement -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/oakwood#madeStatement">
+        <rdfs:domain rdf:resource="http://example.org/oakwood#Person"/>
+        <rdfs:range rdf:resource="http://example.org/oakwood#Statement"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://example.org/oakwood#observedIn -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/oakwood#observedIn">
+        <owl:inverseOf rdf:resource="http://example.org/oakwood#observedPerson"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://example.org/oakwood#observedPerson -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/oakwood#observedPerson">
+        <rdfs:domain rdf:resource="http://example.org/oakwood#Observation"/>
+        <rdfs:range rdf:resource="http://example.org/oakwood#Person"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://example.org/oakwood#observer -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/oakwood#observer">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://example.org/oakwood#Observation"/>
+        <rdfs:range rdf:resource="http://example.org/oakwood#Person"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://example.org/oakwood#occurredAt -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/oakwood#occurredAt">
+        <owl:inverseOf rdf:resource="http://example.org/oakwood#sceneOf"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://example.org/oakwood#Event"/>
+        <rdfs:range rdf:resource="http://example.org/oakwood#Location"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://example.org/oakwood#occurredDuring -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/oakwood#occurredDuring">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://example.org/oakwood#Event"/>
+        <rdfs:range rdf:resource="http://example.org/oakwood#TimePoint"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://example.org/oakwood#partOf -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/oakwood#partOf">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+        <rdfs:domain rdf:resource="http://example.org/oakwood#Location"/>
+        <rdfs:range rdf:resource="http://example.org/oakwood#Location"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://example.org/oakwood#recordsNoPresenceAt -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/oakwood#recordsNoPresenceAt">
+        <rdfs:domain rdf:resource="http://example.org/oakwood#SensorLog"/>
+        <rdfs:range rdf:resource="http://example.org/oakwood#Location"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://example.org/oakwood#recordsPresenceAt -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/oakwood#recordsPresenceAt">
+        <rdfs:domain rdf:resource="http://example.org/oakwood#SensorLog"/>
+        <rdfs:range rdf:resource="http://example.org/oakwood#Location"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://example.org/oakwood#relativeOf -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/oakwood#relativeOf">
+        <rdfs:subPropertyOf rdf:resource="http://example.org/oakwood#knows"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://example.org/oakwood#sceneOf -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/oakwood#sceneOf"/>
+    
+
+
+    <!-- http://example.org/oakwood#spouseOf -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/oakwood#spouseOf">
+        <rdfs:subPropertyOf rdf:resource="http://example.org/oakwood#relativeOf"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#SymmetricProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://example.org/oakwood#sufferedInjury -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/oakwood#sufferedInjury">
+        <rdfs:domain rdf:resource="http://example.org/oakwood#Person"/>
+        <rdfs:range rdf:resource="http://example.org/oakwood#Injury"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://example.org/oakwood#victimOf -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/oakwood#victimOf">
+        <rdfs:domain rdf:resource="http://example.org/oakwood#Person"/>
+        <rdfs:range rdf:resource="http://example.org/oakwood#Crime"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://example.org/oakwood#AlibiStatement -->
+
+    <owl:Class rdf:about="http://example.org/oakwood#AlibiStatement">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://example.org/oakwood#Statement"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://example.org/oakwood#claimedLocation"/>
+                        <owl:someValuesFrom>
+                            <owl:Class>
+                                <owl:intersectionOf rdf:parseType="Collection">
+                                    <rdf:Description rdf:about="http://example.org/oakwood#Location"/>
+                                    <owl:Class>
+                                        <owl:complementOf rdf:resource="http://example.org/oakwood#CrimeScene"/>
+                                    </owl:Class>
+                                </owl:intersectionOf>
+                            </owl:Class>
+                        </owl:someValuesFrom>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://example.org/oakwood#claimedTime"/>
+                        <owl:someValuesFrom rdf:resource="http://example.org/oakwood#TimeOfDeath"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://example.org/oakwood#Statement"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/oakwood#Building -->
+
+    <owl:Class rdf:about="http://example.org/oakwood#Building">
+        <rdfs:subClassOf rdf:resource="http://example.org/oakwood#Location"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/oakwood#BusinessStake -->
+
+    <owl:Class rdf:about="http://example.org/oakwood#BusinessStake">
+        <rdfs:subClassOf rdf:resource="http://example.org/oakwood#FinancialMotive"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/oakwood#CQ4_TraceOnWeapon -->
+
+    <owl:Class rdf:about="http://example.org/oakwood#CQ4_TraceOnWeapon">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://example.org/oakwood#Person"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://example.org/oakwood#leftTraceOn"/>
+                        <owl:someValuesFrom rdf:resource="http://example.org/oakwood#MurderWeapon"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://example.org/oakwood#Person"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/oakwood#ClearedPerson -->
+
+    <owl:Class rdf:about="http://example.org/oakwood#ClearedPerson">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://example.org/oakwood#Person"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://example.org/oakwood#madeStatement"/>
+                        <owl:someValuesFrom rdf:resource="http://example.org/oakwood#CorroboratedAlibi"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://example.org/oakwood#Person"/>
+        <rdfs:subClassOf>
+            <owl:Class>
+                <owl:complementOf>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://example.org/oakwood#committed"/>
+                        <owl:someValuesFrom rdf:resource="http://example.org/oakwood#Murder"/>
+                    </owl:Restriction>
+                </owl:complementOf>
+            </owl:Class>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/oakwood#Concealment -->
+
+    <owl:Class rdf:about="http://example.org/oakwood#Concealment">
+        <rdfs:subClassOf rdf:resource="http://example.org/oakwood#Motive"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/oakwood#ConfirmedTimeOfDeath -->
+
+    <owl:Class rdf:about="http://example.org/oakwood#ConfirmedTimeOfDeath">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://example.org/oakwood#TimeOfDeath"/>
+                    <owl:Restriction>
+                        <owl:onProperty>
+                            <rdf:Description>
+                                <owl:inverseOf rdf:resource="http://example.org/oakwood#atTime"/>
+                            </rdf:Description>
+                        </owl:onProperty>
+                        <owl:someValuesFrom>
+                            <owl:Class>
+                                <owl:intersectionOf rdf:parseType="Collection">
+                                    <rdf:Description rdf:about="http://example.org/oakwood#SensorLog"/>
+                                    <owl:Restriction>
+                                        <owl:onProperty rdf:resource="http://example.org/oakwood#recordsPresenceAt"/>
+                                        <owl:someValuesFrom rdf:resource="http://example.org/oakwood#CrimeScene"/>
+                                    </owl:Restriction>
+                                </owl:intersectionOf>
+                            </owl:Class>
+                        </owl:someValuesFrom>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://example.org/oakwood#TimePoint"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/oakwood#CorroboratedAlibi -->
+
+    <owl:Class rdf:about="http://example.org/oakwood#CorroboratedAlibi">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://example.org/oakwood#AlibiStatement"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://example.org/oakwood#corroboratedBy"/>
+                        <owl:someValuesFrom rdf:resource="http://example.org/oakwood#ReliableEvidence"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://example.org/oakwood#AlibiStatement"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/oakwood#Crime -->
+
+    <owl:Class rdf:about="http://example.org/oakwood#Crime">
+        <rdfs:subClassOf rdf:resource="http://example.org/oakwood#Event"/>
+        <rdfs:subClassOf>
+            <owl:Class>
+                <owl:oneOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://example.org/oakwood#danteMurder"/>
+                </owl:oneOf>
+            </owl:Class>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/oakwood#CrimeScene -->
+
+    <owl:Class rdf:about="http://example.org/oakwood#CrimeScene">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://example.org/oakwood#Location"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://example.org/oakwood#sceneOf"/>
+                        <owl:someValuesFrom rdf:resource="http://example.org/oakwood#Crime"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://example.org/oakwood#Location"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/oakwood#Debt -->
+
+    <owl:Class rdf:about="http://example.org/oakwood#Debt">
+        <rdfs:subClassOf rdf:resource="http://example.org/oakwood#FinancialMotive"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/oakwood#Detective -->
+
+    <owl:Class rdf:about="http://example.org/oakwood#Detective">
+        <rdfs:subClassOf rdf:resource="http://example.org/oakwood#Investigator"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/oakwood#DigitalRecord -->
+
+    <owl:Class rdf:about="http://example.org/oakwood#DigitalRecord">
+        <rdfs:subClassOf rdf:resource="http://example.org/oakwood#PhysicalEvidence"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/oakwood#Estate -->
+
+    <owl:Class rdf:about="http://example.org/oakwood#Estate">
+        <rdfs:subClassOf rdf:resource="http://example.org/oakwood#Location"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/oakwood#Event -->
+
+    <owl:Class rdf:about="http://example.org/oakwood#Event">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/oakwood#Evidence -->
+
+    <owl:Class rdf:about="http://example.org/oakwood#Evidence">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/oakwood#FalseStatement -->
+
+    <owl:Class rdf:about="http://example.org/oakwood#FalseStatement">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://example.org/oakwood#Statement"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://example.org/oakwood#contradictedBy"/>
+                        <owl:someValuesFrom rdf:resource="http://example.org/oakwood#ReliableEvidence"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://example.org/oakwood#Statement"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/oakwood#FamilyMember -->
+
+    <owl:Class rdf:about="http://example.org/oakwood#FamilyMember">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://example.org/oakwood#Person"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://example.org/oakwood#relativeOf"/>
+                        <owl:someValuesFrom rdf:resource="http://example.org/oakwood#Victim"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://example.org/oakwood#Person"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/oakwood#FatalInjury -->
+
+    <owl:Class rdf:about="http://example.org/oakwood#FatalInjury">
+        <rdfs:subClassOf rdf:resource="http://example.org/oakwood#Injury"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/oakwood#FinancialMotive -->
+
+    <owl:Class rdf:about="http://example.org/oakwood#FinancialMotive">
+        <rdfs:subClassOf rdf:resource="http://example.org/oakwood#Motive"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/oakwood#Fingerprint -->
+
+    <owl:Class rdf:about="http://example.org/oakwood#Fingerprint">
+        <rdfs:subClassOf rdf:resource="http://example.org/oakwood#Trace"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/oakwood#Floor -->
+
+    <owl:Class rdf:about="http://example.org/oakwood#Floor">
+        <rdfs:subClassOf rdf:resource="http://example.org/oakwood#Location"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/oakwood#ForensicExaminer -->
+
+    <owl:Class rdf:about="http://example.org/oakwood#ForensicExaminer">
+        <rdfs:subClassOf rdf:resource="http://example.org/oakwood#Investigator"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/oakwood#HasMeans -->
+
+    <owl:Class rdf:about="http://example.org/oakwood#HasMeans">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://example.org/oakwood#Person"/>
+                    <owl:Class>
+                        <owl:unionOf rdf:parseType="Collection">
+                            <owl:Restriction>
+                                <owl:onProperty rdf:resource="http://example.org/oakwood#leftTraceOn"/>
+                                <owl:someValuesFrom rdf:resource="http://example.org/oakwood#MurderWeapon"/>
+                            </owl:Restriction>
+                            <owl:Restriction>
+                                <owl:onProperty rdf:resource="http://example.org/oakwood#observedIn"/>
+                                <owl:someValuesFrom>
+                                    <owl:Class>
+                                        <owl:intersectionOf rdf:parseType="Collection">
+                                            <rdf:Description rdf:about="http://example.org/oakwood#ReliableObservation"/>
+                                            <owl:Restriction>
+                                                <owl:onProperty rdf:resource="http://example.org/oakwood#atLocation"/>
+                                                <owl:someValuesFrom>
+                                                    <owl:Restriction>
+                                                        <owl:onProperty>
+                                                            <rdf:Description>
+                                                                <owl:inverseOf rdf:resource="http://example.org/oakwood#keptIn"/>
+                                                            </rdf:Description>
+                                                        </owl:onProperty>
+                                                        <owl:someValuesFrom rdf:resource="http://example.org/oakwood#MurderWeapon"/>
+                                                    </owl:Restriction>
+                                                </owl:someValuesFrom>
+                                            </owl:Restriction>
+                                            <owl:Restriction>
+                                                <owl:onProperty rdf:resource="http://example.org/oakwood#atTime"/>
+                                                <owl:someValuesFrom>
+                                                    <owl:Restriction>
+                                                        <owl:onProperty rdf:resource="http://example.org/oakwood#before"/>
+                                                        <owl:someValuesFrom rdf:resource="http://example.org/oakwood#TimeOfDeath"/>
+                                                    </owl:Restriction>
+                                                </owl:someValuesFrom>
+                                            </owl:Restriction>
+                                        </owl:intersectionOf>
+                                    </owl:Class>
+                                </owl:someValuesFrom>
+                            </owl:Restriction>
+                        </owl:unionOf>
+                    </owl:Class>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://example.org/oakwood#Person"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/oakwood#Inheritance -->
+
+    <owl:Class rdf:about="http://example.org/oakwood#Inheritance">
+        <rdfs:subClassOf rdf:resource="http://example.org/oakwood#FinancialMotive"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/oakwood#Injury -->
+
+    <owl:Class rdf:about="http://example.org/oakwood#Injury">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/oakwood#Investigator -->
+
+    <owl:Class rdf:about="http://example.org/oakwood#Investigator">
+        <rdfs:subClassOf rdf:resource="http://example.org/oakwood#Person"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/oakwood#Liar -->
+
+    <owl:Class rdf:about="http://example.org/oakwood#Liar">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://example.org/oakwood#Person"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://example.org/oakwood#madeStatement"/>
+                        <owl:someValuesFrom rdf:resource="http://example.org/oakwood#FalseStatement"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://example.org/oakwood#Person"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/oakwood#Location -->
+
+    <owl:Class rdf:about="http://example.org/oakwood#Location">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/oakwood#Motive -->
+
+    <owl:Class rdf:about="http://example.org/oakwood#Motive">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/oakwood#Murder -->
+
+    <owl:Class rdf:about="http://example.org/oakwood#Murder">
+        <rdfs:subClassOf rdf:resource="http://example.org/oakwood#Crime"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://example.org/oakwood#committedBy"/>
+                <owl:someValuesFrom rdf:resource="http://example.org/oakwood#Person"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/oakwood#MurderWeapon -->
+
+    <owl:Class rdf:about="http://example.org/oakwood#MurderWeapon">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://example.org/oakwood#PhysicalObject"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://example.org/oakwood#consistentWith"/>
+                        <owl:someValuesFrom rdf:resource="http://example.org/oakwood#FatalInjury"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://example.org/oakwood#PhysicalObject"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/oakwood#Murderer -->
+
+    <owl:Class rdf:about="http://example.org/oakwood#Murderer">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://example.org/oakwood#Person"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://example.org/oakwood#committed"/>
+                        <owl:someValuesFrom rdf:resource="http://example.org/oakwood#Murder"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://example.org/oakwood#Person"/>
+        <rdfs:subClassOf rdf:resource="http://example.org/oakwood#PersonOfInterest"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/oakwood#Observation -->
+
+    <owl:Class rdf:about="http://example.org/oakwood#Observation">
+        <rdfs:subClassOf rdf:resource="http://example.org/oakwood#Evidence"/>
+        <owl:disjointWith rdf:resource="http://example.org/oakwood#PhysicalEvidence"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/oakwood#OutdoorArea -->
+
+    <owl:Class rdf:about="http://example.org/oakwood#OutdoorArea">
+        <rdfs:subClassOf rdf:resource="http://example.org/oakwood#Location"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/oakwood#Passion -->
+
+    <owl:Class rdf:about="http://example.org/oakwood#Passion">
+        <rdfs:subClassOf rdf:resource="http://example.org/oakwood#Motive"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/oakwood#Person -->
+
+    <owl:Class rdf:about="http://example.org/oakwood#Person">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/oakwood#PersonOfInterest -->
+
+    <owl:Class rdf:about="http://example.org/oakwood#PersonOfInterest">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://example.org/oakwood#Person"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://example.org/oakwood#hasMotive"/>
+                        <owl:someValuesFrom rdf:resource="http://example.org/oakwood#Motive"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://example.org/oakwood#Person"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/oakwood#PhoneLog -->
+
+    <owl:Class rdf:about="http://example.org/oakwood#PhoneLog">
+        <rdfs:subClassOf rdf:resource="http://example.org/oakwood#DigitalRecord"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/oakwood#PhysicalEvidence -->
+
+    <owl:Class rdf:about="http://example.org/oakwood#PhysicalEvidence">
+        <rdfs:subClassOf rdf:resource="http://example.org/oakwood#Evidence"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/oakwood#PhysicalObject -->
+
+    <owl:Class rdf:about="http://example.org/oakwood#PhysicalObject">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/oakwood#PoliceOfficer -->
+
+    <owl:Class rdf:about="http://example.org/oakwood#PoliceOfficer">
+        <rdfs:subClassOf rdf:resource="http://example.org/oakwood#Investigator"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/oakwood#PrimeSuspect -->
+
+    <owl:Class rdf:about="http://example.org/oakwood#PrimeSuspect">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://example.org/oakwood#HasMeans"/>
+                    <rdf:Description rdf:about="http://example.org/oakwood#Liar"/>
+                    <rdf:Description rdf:about="http://example.org/oakwood#PersonOfInterest"/>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://example.org/oakwood#Person"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/oakwood#ReliableEvidence -->
+
+    <owl:Class rdf:about="http://example.org/oakwood#ReliableEvidence">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://example.org/oakwood#PhysicalEvidence"/>
+                    <rdf:Description rdf:about="http://example.org/oakwood#ReliableObservation"/>
+                </owl:unionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://example.org/oakwood#Evidence"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/oakwood#ReliableObservation -->
+
+    <owl:Class rdf:about="http://example.org/oakwood#ReliableObservation">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://example.org/oakwood#Observation"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://example.org/oakwood#observer"/>
+                        <owl:someValuesFrom rdf:resource="http://example.org/oakwood#ReliableWitness"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://example.org/oakwood#Observation"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/oakwood#ReliableWitness -->
+
+    <owl:Class rdf:about="http://example.org/oakwood#ReliableWitness">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://example.org/oakwood#Person"/>
+                    <owl:Class>
+                        <owl:complementOf>
+                            <owl:Restriction>
+                                <owl:onProperty rdf:resource="http://example.org/oakwood#hasMotive"/>
+                                <owl:someValuesFrom rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+                            </owl:Restriction>
+                        </owl:complementOf>
+                    </owl:Class>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://example.org/oakwood#Person"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/oakwood#Revenge -->
+
+    <owl:Class rdf:about="http://example.org/oakwood#Revenge">
+        <rdfs:subClassOf rdf:resource="http://example.org/oakwood#Motive"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/oakwood#Room -->
+
+    <owl:Class rdf:about="http://example.org/oakwood#Room">
+        <rdfs:subClassOf rdf:resource="http://example.org/oakwood#Location"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/oakwood#SensorLog -->
+
+    <owl:Class rdf:about="http://example.org/oakwood#SensorLog">
+        <rdfs:subClassOf rdf:resource="http://example.org/oakwood#DigitalRecord"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/oakwood#Statement -->
+
+    <owl:Class rdf:about="http://example.org/oakwood#Statement">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/oakwood#StrongMotivePerson -->
+
+    <owl:Class rdf:about="http://example.org/oakwood#StrongMotivePerson">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://example.org/oakwood#Person"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://example.org/oakwood#hasMotive"/>
+                        <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</owl:minQualifiedCardinality>
+                        <owl:onClass rdf:resource="http://example.org/oakwood#Motive"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://example.org/oakwood#Person"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/oakwood#TimeOfDeath -->
+
+    <owl:Class rdf:about="http://example.org/oakwood#TimeOfDeath">
+        <rdfs:subClassOf rdf:resource="http://example.org/oakwood#TimePoint"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/oakwood#TimePoint -->
+
+    <owl:Class rdf:about="http://example.org/oakwood#TimePoint">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/oakwood#Trace -->
+
+    <owl:Class rdf:about="http://example.org/oakwood#Trace">
+        <rdfs:subClassOf rdf:resource="http://example.org/oakwood#PhysicalEvidence"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/oakwood#VerifiedStatement -->
+
+    <owl:Class rdf:about="http://example.org/oakwood#VerifiedStatement">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://example.org/oakwood#Statement"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://example.org/oakwood#corroboratedBy"/>
+                        <owl:someValuesFrom rdf:resource="http://example.org/oakwood#ReliableEvidence"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://example.org/oakwood#Statement"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/oakwood#Victim -->
+
+    <owl:Class rdf:about="http://example.org/oakwood#Victim">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://example.org/oakwood#Person"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://example.org/oakwood#victimOf"/>
+                        <owl:someValuesFrom rdf:resource="http://example.org/oakwood#Murder"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://example.org/oakwood#Person"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/oakwood#Weapon -->
+
+    <owl:Class rdf:about="http://example.org/oakwood#Weapon">
+        <rdfs:subClassOf rdf:resource="http://example.org/oakwood#PhysicalObject"/>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://example.org/oakwood#businessStakeMotive -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/oakwood#businessStakeMotive">
+        <rdf:type rdf:resource="http://example.org/oakwood#BusinessStake"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/oakwood#clara -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/oakwood#clara">
+        <rdf:type rdf:resource="http://example.org/oakwood#Person"/>
+        <rdf:type>
+            <owl:Class>
+                <owl:complementOf>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://example.org/oakwood#hasMotive"/>
+                        <owl:someValuesFrom rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+                    </owl:Restriction>
+                </owl:complementOf>
+            </owl:Class>
+        </rdf:type>
+        <employedBy rdf:resource="http://example.org/oakwood#dante"/>
+        <madeStatement rdf:resource="http://example.org/oakwood#stClara"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/oakwood#constableReyes -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/oakwood#constableReyes">
+        <rdf:type rdf:resource="http://example.org/oakwood#PoliceOfficer"/>
+        <rdf:type>
+            <owl:Class>
+                <owl:complementOf>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://example.org/oakwood#hasMotive"/>
+                        <owl:someValuesFrom rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+                    </owl:Restriction>
+                </owl:complementOf>
+            </owl:Class>
+        </rdf:type>
+        <investigates rdf:resource="http://example.org/oakwood#danteMurder"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/oakwood#dante -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/oakwood#dante">
+        <rdf:type rdf:resource="http://example.org/oakwood#Person"/>
+        <sufferedInjury rdf:resource="http://example.org/oakwood#stabWound"/>
+        <victimOf rdf:resource="http://example.org/oakwood#danteMurder"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/oakwood#danteMurder -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/oakwood#danteMurder">
+        <rdf:type rdf:resource="http://example.org/oakwood#Murder"/>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://example.org/oakwood#committedBy"/>
+                <owl:allValuesFrom>
+                    <owl:Class>
+                        <owl:oneOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://example.org/oakwood#clara"/>
+                            <rdf:Description rdf:about="http://example.org/oakwood#helen"/>
+                            <rdf:Description rdf:about="http://example.org/oakwood#james"/>
+                            <rdf:Description rdf:about="http://example.org/oakwood#margaret"/>
+                            <rdf:Description rdf:about="http://example.org/oakwood#tom"/>
+                            <rdf:Description rdf:about="http://example.org/oakwood#victor"/>
+                        </owl:oneOf>
+                    </owl:Class>
+                </owl:allValuesFrom>
+            </owl:Restriction>
+        </rdf:type>
+        <occurredAt rdf:resource="http://example.org/oakwood#library"/>
+        <occurredDuring rdf:resource="http://example.org/oakwood#t2100"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/oakwood#debtMotive -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/oakwood#debtMotive">
+        <rdf:type rdf:resource="http://example.org/oakwood#Debt"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/oakwood#dismissalMotive -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/oakwood#dismissalMotive">
+        <rdf:type rdf:resource="http://example.org/oakwood#Revenge"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/oakwood#drOkafor -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/oakwood#drOkafor">
+        <rdf:type rdf:resource="http://example.org/oakwood#ForensicExaminer"/>
+        <rdf:type>
+            <owl:Class>
+                <owl:complementOf>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://example.org/oakwood#hasMotive"/>
+                        <owl:someValuesFrom rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+                    </owl:Restriction>
+                </owl:complementOf>
+            </owl:Class>
+        </rdf:type>
+        <investigates rdf:resource="http://example.org/oakwood#danteMurder"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/oakwood#drawingRoom -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/oakwood#drawingRoom">
+        <rdf:type rdf:resource="http://example.org/oakwood#Room"/>
+        <partOf rdf:resource="http://example.org/oakwood#groundFloor"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/oakwood#fingerprintHelen -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/oakwood#fingerprintHelen">
+        <rdf:type rdf:resource="http://example.org/oakwood#Fingerprint"/>
+        <collectedBy rdf:resource="http://example.org/oakwood#drOkafor"/>
+        <foundOn rdf:resource="http://example.org/oakwood#letterOpener"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/oakwood#fingerprintVictor -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/oakwood#fingerprintVictor">
+        <rdf:type rdf:resource="http://example.org/oakwood#Fingerprint"/>
+        <collectedBy rdf:resource="http://example.org/oakwood#drOkafor"/>
+        <foundOn rdf:resource="http://example.org/oakwood#letterOpener"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/oakwood#fraudExposureMotive -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/oakwood#fraudExposureMotive">
+        <rdf:type rdf:resource="http://example.org/oakwood#Concealment"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/oakwood#garden -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/oakwood#garden">
+        <rdf:type rdf:resource="http://example.org/oakwood#OutdoorArea"/>
+        <partOf rdf:resource="http://example.org/oakwood#oakwoodEstate"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/oakwood#gardenSensorLog -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/oakwood#gardenSensorLog">
+        <rdf:type rdf:resource="http://example.org/oakwood#SensorLog"/>
+        <atLocation rdf:resource="http://example.org/oakwood#garden"/>
+        <atTime rdf:resource="http://example.org/oakwood#t2100"/>
+        <collectedBy rdf:resource="http://example.org/oakwood#constableReyes"/>
+        <recordsNoPresenceAt rdf:resource="http://example.org/oakwood#garden"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/oakwood#groundFloor -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/oakwood#groundFloor">
+        <rdf:type rdf:resource="http://example.org/oakwood#Floor"/>
+        <partOf rdf:resource="http://example.org/oakwood#oakwoodMansion"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/oakwood#hall -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/oakwood#hall">
+        <rdf:type rdf:resource="http://example.org/oakwood#Room"/>
+        <adjacentTo rdf:resource="http://example.org/oakwood#drawingRoom"/>
+        <adjacentTo rdf:resource="http://example.org/oakwood#garden"/>
+        <adjacentTo rdf:resource="http://example.org/oakwood#kitchen"/>
+        <partOf rdf:resource="http://example.org/oakwood#groundFloor"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/oakwood#helen -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/oakwood#helen">
+        <rdf:type rdf:resource="http://example.org/oakwood#Person"/>
+        <employedBy rdf:resource="http://example.org/oakwood#dante"/>
+        <hasMotive rdf:resource="http://example.org/oakwood#dismissalMotive"/>
+        <leftTrace rdf:resource="http://example.org/oakwood#fingerprintHelen"/>
+        <madeStatement rdf:resource="http://example.org/oakwood#stHelen"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/oakwood#inheritanceMotive -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/oakwood#inheritanceMotive">
+        <rdf:type rdf:resource="http://example.org/oakwood#Inheritance"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/oakwood#inspectorHale -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/oakwood#inspectorHale">
+        <rdf:type rdf:resource="http://example.org/oakwood#Detective"/>
+        <rdf:type>
+            <owl:Class>
+                <owl:complementOf>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://example.org/oakwood#hasMotive"/>
+                        <owl:someValuesFrom rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+                    </owl:Restriction>
+                </owl:complementOf>
+            </owl:Class>
+        </rdf:type>
+        <investigates rdf:resource="http://example.org/oakwood#danteMurder"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/oakwood#james -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/oakwood#james">
+        <rdf:type rdf:resource="http://example.org/oakwood#Person"/>
+        <hasMotive rdf:resource="http://example.org/oakwood#debtMotive"/>
+        <madeStatement rdf:resource="http://example.org/oakwood#stJames"/>
+        <relativeOf rdf:resource="http://example.org/oakwood#dante"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/oakwood#kitchen -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/oakwood#kitchen">
+        <rdf:type rdf:resource="http://example.org/oakwood#Room"/>
+        <partOf rdf:resource="http://example.org/oakwood#groundFloor"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/oakwood#letterOpener -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/oakwood#letterOpener">
+        <rdf:type rdf:resource="http://example.org/oakwood#PhysicalObject"/>
+        <consistentWith rdf:resource="http://example.org/oakwood#stabWound"/>
+        <keptIn rdf:resource="http://example.org/oakwood#study"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/oakwood#library -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/oakwood#library">
+        <rdf:type rdf:resource="http://example.org/oakwood#Room"/>
+        <adjacentTo rdf:resource="http://example.org/oakwood#study"/>
+        <partOf rdf:resource="http://example.org/oakwood#groundFloor"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/oakwood#librarySensorLog -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/oakwood#librarySensorLog">
+        <rdf:type rdf:resource="http://example.org/oakwood#SensorLog"/>
+        <atLocation rdf:resource="http://example.org/oakwood#library"/>
+        <atTime rdf:resource="http://example.org/oakwood#t2100"/>
+        <collectedBy rdf:resource="http://example.org/oakwood#constableReyes"/>
+        <recordsPresenceAt rdf:resource="http://example.org/oakwood#library"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/oakwood#margaret -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/oakwood#margaret">
+        <rdf:type rdf:resource="http://example.org/oakwood#Person"/>
+        <hasMotive rdf:resource="http://example.org/oakwood#inheritanceMotive"/>
+        <madeStatement rdf:resource="http://example.org/oakwood#stMargaret"/>
+        <spouseOf rdf:resource="http://example.org/oakwood#dante"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/oakwood#oakwoodEstate -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/oakwood#oakwoodEstate">
+        <rdf:type rdf:resource="http://example.org/oakwood#Estate"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/oakwood#oakwoodMansion -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/oakwood#oakwoodMansion">
+        <rdf:type rdf:resource="http://example.org/oakwood#Building"/>
+        <partOf rdf:resource="http://example.org/oakwood#oakwoodEstate"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/oakwood#obsClaraSeesJames -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/oakwood#obsClaraSeesJames">
+        <rdf:type rdf:resource="http://example.org/oakwood#Observation"/>
+        <atLocation rdf:resource="http://example.org/oakwood#drawingRoom"/>
+        <atTime rdf:resource="http://example.org/oakwood#t2100"/>
+        <collectedBy rdf:resource="http://example.org/oakwood#inspectorHale"/>
+        <observedPerson rdf:resource="http://example.org/oakwood#james"/>
+        <observer rdf:resource="http://example.org/oakwood#clara"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/oakwood#obsClaraSeesMargaret -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/oakwood#obsClaraSeesMargaret">
+        <rdf:type rdf:resource="http://example.org/oakwood#Observation"/>
+        <atLocation rdf:resource="http://example.org/oakwood#drawingRoom"/>
+        <atTime rdf:resource="http://example.org/oakwood#t2100"/>
+        <collectedBy rdf:resource="http://example.org/oakwood#inspectorHale"/>
+        <observedPerson rdf:resource="http://example.org/oakwood#margaret"/>
+        <observer rdf:resource="http://example.org/oakwood#clara"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/oakwood#obsClaraSeesVictor -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/oakwood#obsClaraSeesVictor">
+        <rdf:type rdf:resource="http://example.org/oakwood#Observation"/>
+        <atLocation rdf:resource="http://example.org/oakwood#study"/>
+        <atTime rdf:resource="http://example.org/oakwood#t2030"/>
+        <collectedBy rdf:resource="http://example.org/oakwood#inspectorHale"/>
+        <observedPerson rdf:resource="http://example.org/oakwood#victor"/>
+        <observer rdf:resource="http://example.org/oakwood#clara"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/oakwood#stClara -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/oakwood#stClara">
+        <rdf:type rdf:resource="http://example.org/oakwood#Statement"/>
+        <claimedLocation rdf:resource="http://example.org/oakwood#drawingRoom"/>
+        <claimedTime rdf:resource="http://example.org/oakwood#t2100"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/oakwood#stHelen -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/oakwood#stHelen">
+        <rdf:type rdf:resource="http://example.org/oakwood#Statement"/>
+        <claimedLocation rdf:resource="http://example.org/oakwood#study"/>
+        <claimedTime rdf:resource="http://example.org/oakwood#t2100"/>
+        <corroboratedBy rdf:resource="http://example.org/oakwood#studyPhoneLog"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/oakwood#stJames -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/oakwood#stJames">
+        <rdf:type rdf:resource="http://example.org/oakwood#Statement"/>
+        <claimedLocation rdf:resource="http://example.org/oakwood#drawingRoom"/>
+        <claimedTime rdf:resource="http://example.org/oakwood#t2100"/>
+        <corroboratedBy rdf:resource="http://example.org/oakwood#obsClaraSeesJames"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/oakwood#stMargaret -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/oakwood#stMargaret">
+        <rdf:type rdf:resource="http://example.org/oakwood#Statement"/>
+        <claimedLocation rdf:resource="http://example.org/oakwood#drawingRoom"/>
+        <claimedTime rdf:resource="http://example.org/oakwood#t2100"/>
+        <corroboratedBy rdf:resource="http://example.org/oakwood#obsClaraSeesMargaret"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/oakwood#stTom -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/oakwood#stTom">
+        <rdf:type rdf:resource="http://example.org/oakwood#Statement"/>
+        <claimedLocation rdf:resource="http://example.org/oakwood#kitchen"/>
+        <claimedTime rdf:resource="http://example.org/oakwood#t2100"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/oakwood#stVictor -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/oakwood#stVictor">
+        <rdf:type rdf:resource="http://example.org/oakwood#Statement"/>
+        <claimedLocation rdf:resource="http://example.org/oakwood#garden"/>
+        <claimedTime rdf:resource="http://example.org/oakwood#t2100"/>
+        <contradictedBy rdf:resource="http://example.org/oakwood#gardenSensorLog"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/oakwood#stabWound -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/oakwood#stabWound">
+        <rdf:type rdf:resource="http://example.org/oakwood#FatalInjury"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/oakwood#study -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/oakwood#study">
+        <rdf:type rdf:resource="http://example.org/oakwood#Room"/>
+        <partOf rdf:resource="http://example.org/oakwood#groundFloor"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/oakwood#studyPhoneLog -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/oakwood#studyPhoneLog">
+        <rdf:type rdf:resource="http://example.org/oakwood#PhoneLog"/>
+        <atLocation rdf:resource="http://example.org/oakwood#study"/>
+        <atTime rdf:resource="http://example.org/oakwood#t2100"/>
+        <collectedBy rdf:resource="http://example.org/oakwood#constableReyes"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/oakwood#t2000 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/oakwood#t2000">
+        <rdf:type rdf:resource="http://example.org/oakwood#TimePoint"/>
+        <before rdf:resource="http://example.org/oakwood#t2030"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/oakwood#t2030 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/oakwood#t2030">
+        <rdf:type rdf:resource="http://example.org/oakwood#TimePoint"/>
+        <before rdf:resource="http://example.org/oakwood#t2100"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/oakwood#t2100 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/oakwood#t2100">
+        <rdf:type rdf:resource="http://example.org/oakwood#TimeOfDeath"/>
+        <rdf:type rdf:resource="http://example.org/oakwood#TimePoint"/>
+        <before rdf:resource="http://example.org/oakwood#t2130"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/oakwood#t2130 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/oakwood#t2130">
+        <rdf:type rdf:resource="http://example.org/oakwood#TimePoint"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/oakwood#tom -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/oakwood#tom">
+        <rdf:type rdf:resource="http://example.org/oakwood#Person"/>
+        <rdf:type>
+            <owl:Class>
+                <owl:complementOf>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://example.org/oakwood#hasMotive"/>
+                        <owl:someValuesFrom rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+                    </owl:Restriction>
+                </owl:complementOf>
+            </owl:Class>
+        </rdf:type>
+        <employedBy rdf:resource="http://example.org/oakwood#dante"/>
+        <madeStatement rdf:resource="http://example.org/oakwood#stTom"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/oakwood#victor -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/oakwood#victor">
+        <rdf:type rdf:resource="http://example.org/oakwood#Person"/>
+        <businessPartnerOf rdf:resource="http://example.org/oakwood#dante"/>
+        <hasMotive rdf:resource="http://example.org/oakwood#businessStakeMotive"/>
+        <hasMotive rdf:resource="http://example.org/oakwood#fraudExposureMotive"/>
+        <leftTrace rdf:resource="http://example.org/oakwood#fingerprintVictor"/>
+        <madeStatement rdf:resource="http://example.org/oakwood#stVictor"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // General axioms
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://example.org/oakwood#Building"/>
+            <rdf:Description rdf:about="http://example.org/oakwood#Estate"/>
+            <rdf:Description rdf:about="http://example.org/oakwood#Floor"/>
+            <rdf:Description rdf:about="http://example.org/oakwood#OutdoorArea"/>
+            <rdf:Description rdf:about="http://example.org/oakwood#Room"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://example.org/oakwood#Concealment"/>
+            <rdf:Description rdf:about="http://example.org/oakwood#FinancialMotive"/>
+            <rdf:Description rdf:about="http://example.org/oakwood#Passion"/>
+            <rdf:Description rdf:about="http://example.org/oakwood#Revenge"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://example.org/oakwood#Event"/>
+            <rdf:Description rdf:about="http://example.org/oakwood#Evidence"/>
+            <rdf:Description rdf:about="http://example.org/oakwood#Injury"/>
+            <rdf:Description rdf:about="http://example.org/oakwood#Location"/>
+            <rdf:Description rdf:about="http://example.org/oakwood#Motive"/>
+            <rdf:Description rdf:about="http://example.org/oakwood#Person"/>
+            <rdf:Description rdf:about="http://example.org/oakwood#PhysicalObject"/>
+            <rdf:Description rdf:about="http://example.org/oakwood#Statement"/>
+            <rdf:Description rdf:about="http://example.org/oakwood#TimePoint"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+        <owl:distinctMembers rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://example.org/oakwood#businessStakeMotive"/>
+            <rdf:Description rdf:about="http://example.org/oakwood#clara"/>
+            <rdf:Description rdf:about="http://example.org/oakwood#constableReyes"/>
+            <rdf:Description rdf:about="http://example.org/oakwood#dante"/>
+            <rdf:Description rdf:about="http://example.org/oakwood#danteMurder"/>
+            <rdf:Description rdf:about="http://example.org/oakwood#debtMotive"/>
+            <rdf:Description rdf:about="http://example.org/oakwood#dismissalMotive"/>
+            <rdf:Description rdf:about="http://example.org/oakwood#drOkafor"/>
+            <rdf:Description rdf:about="http://example.org/oakwood#drawingRoom"/>
+            <rdf:Description rdf:about="http://example.org/oakwood#fingerprintHelen"/>
+            <rdf:Description rdf:about="http://example.org/oakwood#fingerprintVictor"/>
+            <rdf:Description rdf:about="http://example.org/oakwood#fraudExposureMotive"/>
+            <rdf:Description rdf:about="http://example.org/oakwood#garden"/>
+            <rdf:Description rdf:about="http://example.org/oakwood#gardenSensorLog"/>
+            <rdf:Description rdf:about="http://example.org/oakwood#groundFloor"/>
+            <rdf:Description rdf:about="http://example.org/oakwood#hall"/>
+            <rdf:Description rdf:about="http://example.org/oakwood#helen"/>
+            <rdf:Description rdf:about="http://example.org/oakwood#inheritanceMotive"/>
+            <rdf:Description rdf:about="http://example.org/oakwood#inspectorHale"/>
+            <rdf:Description rdf:about="http://example.org/oakwood#james"/>
+            <rdf:Description rdf:about="http://example.org/oakwood#kitchen"/>
+            <rdf:Description rdf:about="http://example.org/oakwood#letterOpener"/>
+            <rdf:Description rdf:about="http://example.org/oakwood#library"/>
+            <rdf:Description rdf:about="http://example.org/oakwood#librarySensorLog"/>
+            <rdf:Description rdf:about="http://example.org/oakwood#margaret"/>
+            <rdf:Description rdf:about="http://example.org/oakwood#oakwoodEstate"/>
+            <rdf:Description rdf:about="http://example.org/oakwood#oakwoodMansion"/>
+            <rdf:Description rdf:about="http://example.org/oakwood#obsClaraSeesJames"/>
+            <rdf:Description rdf:about="http://example.org/oakwood#obsClaraSeesMargaret"/>
+            <rdf:Description rdf:about="http://example.org/oakwood#obsClaraSeesVictor"/>
+            <rdf:Description rdf:about="http://example.org/oakwood#stClara"/>
+            <rdf:Description rdf:about="http://example.org/oakwood#stHelen"/>
+            <rdf:Description rdf:about="http://example.org/oakwood#stJames"/>
+            <rdf:Description rdf:about="http://example.org/oakwood#stMargaret"/>
+            <rdf:Description rdf:about="http://example.org/oakwood#stTom"/>
+            <rdf:Description rdf:about="http://example.org/oakwood#stVictor"/>
+            <rdf:Description rdf:about="http://example.org/oakwood#stabWound"/>
+            <rdf:Description rdf:about="http://example.org/oakwood#study"/>
+            <rdf:Description rdf:about="http://example.org/oakwood#studyPhoneLog"/>
+            <rdf:Description rdf:about="http://example.org/oakwood#t2000"/>
+            <rdf:Description rdf:about="http://example.org/oakwood#t2030"/>
+            <rdf:Description rdf:about="http://example.org/oakwood#t2100"/>
+            <rdf:Description rdf:about="http://example.org/oakwood#t2130"/>
+            <rdf:Description rdf:about="http://example.org/oakwood#tom"/>
+            <rdf:Description rdf:about="http://example.org/oakwood#victor"/>
+        </owl:distinctMembers>
+    </rdf:Description>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
